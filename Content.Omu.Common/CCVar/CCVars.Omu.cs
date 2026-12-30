@@ -75,4 +75,7 @@ public sealed partial class OmuCVars
 
     public static readonly CVarDef<bool> SkillSystemEffectToggle =
         CVarDef.Create("omu.skill_system_effect_toggle", true, CVar.SERVER | CVar.SERVERONLY);
+
+    public static readonly CVarDef<float> StationRadioVolume =
+        CVarDef.Create("StationRadio.volume", 0.50f, CVar.CLIENT | CVar.REPLICATED);
 }
