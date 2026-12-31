@@ -3,14 +3,14 @@ using Robust.Shared.GameStates;
 
 namespace Content.Goobstation.Shared.StationRadio.Components;
 
-[RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
+[RegisterComponent, NetworkedComponent, AutoGenerateComponentState(true)]
 public sealed partial class StationRadioReceiverComponent : Component
 {
     /// <summary>
     /// The sound entity being played
     /// </summary>
-    [DataField, AutoNetworkedField]
-    public EntityUid? SoundEntity;
+    [DataField]
+    public EntityUid? SoundEntity = null;
 
     /// <summary>
     /// Is the radio turned on
